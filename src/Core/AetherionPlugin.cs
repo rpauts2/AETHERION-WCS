@@ -850,7 +850,7 @@ public class AetherionPlugin : BasePlugin
             {
                 foreach (var p in Utilities.GetPlayers())
                 {
-                    if (p != null && p.IsValid && !p.IsBot && p.PawnIsAlive)
+                    if (p != null && p.IsValid && !p.IsBot)
                         _contracts.OnPlayTime(p.SteamID, 5f);
                 }
             }
